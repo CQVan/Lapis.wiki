@@ -1,0 +1,3 @@
+Welcome to the Lapis wiki!
+
+This project originally started when I was working with Vercel's serverless functions and I realized the shear organization it offered compared to other frameworks that required either a single massive file or a messy workaround to separate the API to multiple files. But because you could only use this type of framework in Vercel, I figured that I would try to make my own version that was inspired by the serverless function framework, while expanding on the functionality it offers.
