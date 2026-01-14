@@ -1,3 +1,7 @@
+## Installation
+Ok give me a second while i get this into *pip*
+
+## First Server
 To create a basic Lapis server, create a folder called *api* and create python script named *path.py*
 then within your main folder create a python script to start the server (we will call this script *main.py* in our example)
 
