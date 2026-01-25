@@ -7,4 +7,4 @@ Because this model was tightly coupled to specific hosting platforms, I set out 
 In this wiki you will be able to find resources for writing a Lapis server such as:
 - [First Steps](url)
 - Different Communication Protocols
- - [HTTP 1/1.1](url)
+  - [HTTP 1/1.1](https://github.com/CQVan/Lapis/wiki/HTTP-1-1.1)
