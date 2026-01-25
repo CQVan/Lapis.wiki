@@ -43,3 +43,5 @@ async def GET (request: Request) -> Response:
 
 now you have the foundational knowledge of writing a HTTP 1/1.1 endpoint in Lapis!
 
+# Streaming Server Responses
+Documentation coming soon...
