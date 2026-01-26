@@ -8,4 +8,4 @@ In this wiki you will be able to find resources for writing a Lapis server such 
 - [First Steps](https://github.com/CQVan/Lapis/wiki/First-Steps)
 - Concepts (Page coming soon!)
 - Different Communication Protocols
-  - [HTTP 1.X](https://github.com/CQVan/Lapis/wiki/HTTP-1-1.1)
+  - [HTTP 1.X](https://github.com/CQVan/Lapis/wiki/HTTP-1.X)
