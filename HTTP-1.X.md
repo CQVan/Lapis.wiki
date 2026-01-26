@@ -1,5 +1,5 @@
 # Writing an Endpoint
-Lapis' native HTTP 1/1.1 request handler supports all methods offered by python's native *http.HTTPMethod* library which include the follow:
+Lapis' native HTTP 1/1.1 request handler supports all methods offered by python's native `http.HTTPMethod` enum which include the following methods:
 - CONNECT
 - DELETE
 - GET
