@@ -6,6 +6,6 @@ Because this model was tightly coupled to specific hosting platforms, I set out 
 
 In this wiki you will be able to find resources for writing a Lapis server such as:
 - [First Steps](https://github.com/CQVan/Lapis/wiki/First-Steps)
-- Concepts (Page coming soon!)
 - Different Communication Protocols
   - [HTTP 1.X](https://github.com/CQVan/Lapis/wiki/HTTP-1.X)
+  - [WebSockets](https://github.com/CQVan/Lapis/wiki/WebSockets)
