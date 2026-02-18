@@ -20,7 +20,7 @@ async def GET (request : Request) -> Response:
 async def POST (request : Request) -> Response:
      # ...
 
-async def <Method Here> (request : Request) -> Response:
+async def [Method Here] (request : Request) -> Response:
      # ...
 ```
 
