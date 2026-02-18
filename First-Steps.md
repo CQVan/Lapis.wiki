@@ -4,8 +4,8 @@ To install Lapis onto your project you can use this command in your terminal:
 `pip install lapis-api`
 
 ## First Server
-To create a basic Lapis server, create a folder called *api* and create python script named *path.py*
-then within your main folder create a python script to start the server (we will call this script *main.py* in our example)
+To create a basic Lapis server, create a folder called **api** and create python script named **path.py**
+then within your main folder create a python script to start the server (we will call this script **main.py** in our example)
 
 Your project directory should look like this:
 
@@ -16,7 +16,7 @@ project-root/
 `-- main.py
 ```
 
-Then within the *api/path.py* file create your first GET api endpoint by adding the following code:
+Then within the **api/path.py** file create your first GET api endpoint by adding the following code:
 ```py
 from lapis import Response, Request
 
@@ -24,7 +24,7 @@ async def GET (req : Request) -> Response:
     return Response(status_code=200, body="Hello World!")
 ```
 
-Finally by adding the following code to *main.py* and running it:
+Finally by adding the following code to **main.py** and running it:
 ```py
 from lapis import Lapis
 
