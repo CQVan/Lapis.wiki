@@ -1,5 +1,7 @@
 ## Installation
-Ok give me a second while i get this into *pip*
+To install Lapis onto your project you can use this command in your terminal:
+
+`pip install lapis-api`
 
 ## First Server
 To create a basic Lapis server, create a folder called *api* and create python script named *path.py*
