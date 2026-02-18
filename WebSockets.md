@@ -1,4 +1,4 @@
-# Basics
+# Writing an endpoint
 Defining a WebSocket endpoint create this function in a path endpoint file:
 ```py
 async def WEBSOCKET(portal : WSPortal):
