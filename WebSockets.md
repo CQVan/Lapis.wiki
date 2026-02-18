@@ -1,4 +1,4 @@
-# Writing an endpoint
+# Writing an Endpoint
 Defining a WebSocket endpoint create this function in a path endpoint file:
 ```py
 async def WEBSOCKET(portal : WSPortal):
@@ -22,4 +22,4 @@ The portal object has a couple methods usable by the endpoint function to handle
 - closes the connection between server and client
 - can pass in a close code if you would like to replace the default 1000 close code
 
-The portal object also has things like `portal.closed` and `portal.ping(timeout)` which can be used to check the connection between server and client
+The portal object also has things like `portal.closed` and `portal.ping(timeout)` which can be used to check the state of the connection between server and client.
