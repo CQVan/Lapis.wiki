@@ -21,27 +21,18 @@ The example above creates the following API endpoints:
 ## Restrictions
 
 The names of each folder must be able to be a valid section of a URL path.
-
-This means that the names must:
-
-- not contain spaces
-- not contain reserved characters: `! * ' ( ) ; : @ & = + $ , / ? # [ ]`
-- not contain percent signs (`%`) unless part of valid URL encoding
-- use only URL-safe characters:
-  - letters `a–z`
-  - letters `A–Z`
+This means that:
+- The path must start with a forward slash `/`
+- Each folder name may only contain:
+  - letters `a–z` or `A–Z`
   - numbers `0–9`
-  - hyphens `-`
-  - underscores `_`
   - periods `.`
-- not start or end with a period (`.`)
-- not contain consecutive periods (`..`)
-- be case-consistent (lowercase is recommended)
-
-**Examples:**
-- `users`
-- `generic-path`
-- `united-states`
+  - underscores `_`
+  - hyphens `-`
+- Folder names must **not contain spaces**
+- Folder names must **not contain reserved URL characters** (such as `?`, `#`, `&`, `:`, etc.)
+- Multiple folders must be separated by a single forward slash `/`
+- Empty folder names (e.g., `//`) are not allowed
 
 # Slugs
 To define an endpoint reachable by a slug in Lapis, create a folder in your API directory following the format:
