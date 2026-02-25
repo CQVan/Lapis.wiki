@@ -1,3 +1,7 @@
-### Introduction
-- [Home](https://github.com/CQVan/Lapis/wiki)
-- [First Steps](https://github.com/CQVan/Lapis/wiki/First-Steps)
+* Home
+  * Welcome to the Lapis wiki!
+* First Steps
+* Creating Routes
+* Different Communication Protocols
+  * HTTP 1.X
+  * WebSockets
