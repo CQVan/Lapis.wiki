@@ -2,15 +2,15 @@
 
 ## Getting Started
 
-* [[Home]]
-* [[First Steps]]
+[[Home]]
+[[First Steps]]
 
 ## Core Concepts
 
-* [[Creating Routes]]
+[[Creating Routes]]
 
 ## Communication Protocols
 
-* [[HTTP 1.X]]
-* [[WebSockets]]
-* [[Custom Protocols]]
+[[HTTP 1.X]]
+[[WebSockets]]
+[[Custom Protocols]]
