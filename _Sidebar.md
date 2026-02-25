@@ -9,6 +9,7 @@
 ## Core Concepts
 
 * [[Creating Routes]]
+  * [Slugs](https://github.com/CQVan/Lapis/wiki/Creating-Routes#slugs)
 
 ## Communication Protocols
 
