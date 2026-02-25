@@ -13,3 +13,4 @@
 
 * [[HTTP 1.X]]
 * [[WebSockets]]
+* [[Custom Protocols]]
