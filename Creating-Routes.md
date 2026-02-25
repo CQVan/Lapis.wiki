@@ -103,3 +103,40 @@ project
 └── main.py
 ```
 
+## Restrictions
+
+When creating slug endpoints there are some restrictions to the structure of the directory in order to prevent overlapping slugs/endpoints
+
+Firstly, nested slugs cannot have matching names with slugs they are nested in or nested within them.
+
+Directories like:
+```
+project
+├── api
+│   └── [slug1]
+│       └── [slug1]
+│           └── [slug2]
+└── main.py
+```
+or
+```
+project
+├── api
+│   └── [slug2]
+│       └── [slug1]
+│           └── [slug1]
+└── main.py
+```
+are not valid because [slug1] is present multiple times.
+
+Secondly, slug endpoints cannot overlap where the structure of 2 slug directories match.
+
+An example of this is the following example:
+- `/[user]/comments/[commentid]/replies`
+- `/[post]/comments/[commentid]/replies`
+
+or here:
+- `/[user]/settings`
+- `/[organization]/settings`
+
+where while the slugs differ in name, the overall structure of the directories are identical
