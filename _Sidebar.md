@@ -1,8 +1,9 @@
 # Lapis Documentation
 
+* [[Home]]
+
 ## Getting Started
 
-* [[Home]]
 * [[First Steps]]
 
 ## Core Concepts
