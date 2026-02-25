@@ -3,7 +3,6 @@
 ## Getting Started
 
 * [[Home]]
-* [[Welcome to the Lapis wiki!]]
 * [[First Steps]]
 
 ## Core Concepts
