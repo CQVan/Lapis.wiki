@@ -1,11 +1,16 @@
-Introduction
-* [Home](Home)
-* [Welcome to the Lapis wiki!](Welcome%20to%20the%20Lapis%20wiki!)
-* [First Steps](First%20Steps)
+# Lapis Documentation
 
-Concepts
-* [Creating Routes](Creating%20Routes)
+## Getting Started
 
-Protocols
-* [HTTP 1.X](HTTP%201.X)
-* [WebSockets](WebSockets)
+* [[Home]]
+* [[Welcome to the Lapis wiki!]]
+* [[First Steps]]
+
+## Core Concepts
+
+* [[Creating Routes]]
+
+## Communication Protocols
+
+* [[HTTP 1.X]]
+* [[WebSockets]]
