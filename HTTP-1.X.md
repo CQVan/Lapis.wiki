@@ -25,6 +25,28 @@ async def [Method Here] (request : Request) -> Response:
 ```
 
 where you can fill in any method you would like to handle
+
+## Reading Request Data
+A Request contains the URL query parameters, headers, and body. 
+Query parameter values are grouped into lists, even when a key appears only once. 
+For example, `?tag=red&tag=blue` becomes `{"tag": ["red", "blue"]}`.
+
+```py
+async def GET(request: Request) -> Response:
+    tags = request.query_params.get("tag", [])
+    return Response.json({"tags": tags})
+```
+
+For JSON request bodies, use `Request.json()`. It decodes the body into Python data; malformed JSON results in a 400 Bad Request.
+
+```py
+async def POST(request: Request) -> Response:
+    data = request.json()
+    return Response.json({"received": data}, status_code=201)
+```
+
+`Response.json()` serializes the data and sets the JSON content type automatically.
+
 ## Sending a Response
 HTTP endpoints are expected to return a Response object (or variant of the Response object that you may see later)
 
