@@ -29,7 +29,7 @@ where you can fill in any method you would like to handle
 ## Reading Request Data
 A Request contains the URL query parameters, headers, and body. 
 Query parameter values are grouped into lists, even when a key appears only once. 
-For example, `?tag=red&tag=blue` becomes `{"tag": ["red", "blue"]}`.
+For example, `?tag=red&tag=blue` becomes `{"tag": ["red", "blue"]}` and `?param=value` becomes `{"param": ["value"]}`.
 
 ```py
 async def GET(request: Request) -> Response:
